@@ -230,7 +230,7 @@ export const Chat = () => {
                       }`}>
                         {msg.message && <p className="text-sm leading-relaxed">{msg.message}</p>}
                         {msg.file_path && (
-                          <a href={`http://localhost:8000/uploads/${msg.file_path}`}
+                          <a href={`/uploads/${msg.file_path}`}
                             target="_blank" rel="noreferrer"
                             className="flex items-center space-x-2 mt-2 text-xs bg-white/15 hover:bg-white/25 rounded-lg px-3 py-2 transition-colors">
                             <Download className="w-3 h-3 flex-shrink-0" />
